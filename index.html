@@ -1,0 +1,78 @@
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор</title>
+    <style>
+        .button {
+            background-color: rgb(104, 102, 102);
+            width: 50px;
+            aspect-ratio: 1;
+            margin: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .button:active {
+            width: 48px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="button" id="one">1</div>
+    <div class="button" id="two">2</div>
+    <div class="button" id="plus">+</div>
+    <div class="button" id="equals">=</div>
+    
+    <div id="result">0</div>
+    <script>
+        let first = null;
+        let action = '';
+        let second = 0;
+        let one = document.getElementById('one');
+        let two = document.getElementById('two');
+        let plus = document.getElementById('plus')
+        let resultDisplay = document.getElementById('result');
+        let equals = document.getElementById('equals');
+
+        one.addEventListener('click', () => {
+            if (!action) {
+                first = Number(one.innerHTML);
+            } else {
+                first = Number(one.innerHTML);
+            }
+            console.log('one');
+        });
+
+        two.addEventListener('click', () => {
+            if (action) {
+                second = Number(two.innerHTML);
+            } else {
+                first = Number(two.innerHTML);
+            }
+                        console.log('two');
+
+        });
+        plus.addEventListener('click',() =>{
+            action = plus.innerHTML
+            console.log("plus")
+        })
+
+        equals.addEventListener('click', () => {
+            if (action === "+") {
+                let res = first + second;
+                resultDisplay.innerHTML = res;
+            }
+            console.log("equals")
+            first,second = 0
+            actioin = ''
+        });
+    </script>
+</body>
+
+</html>
