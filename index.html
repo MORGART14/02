@@ -28,7 +28,7 @@
     <div class="button" id="two">2</div>
     <div class="button" id="plus">+</div>
     <div class="button" id="equals">=</div>
-    
+
     <div id="result">0</div>
     <script>
         let first = null;
@@ -55,10 +55,10 @@
             } else {
                 first = Number(two.innerHTML);
             }
-                        console.log('two');
+            console.log('two');
 
         });
-        plus.addEventListener('click',() =>{
+        plus.addEventListener('click', () => {
             action = plus.innerHTML
             console.log("plus")
         })
@@ -69,11 +69,16 @@
                 resultDisplay.innerHTML = res;
             }
             console.log("equals")
-            first,second = 0
+            first, second = 0
             actioin = ''
-        });
-        history                                                                                                                                                                                                                                                                                                                                                                                                                                 
+        });                                                                                                                                                                                                                                                                                                                                                                                                                           
     </script>
 </body>
+<div class="calculator">
+    <div id="input_screen">
+        <input value="0" autofocus class="no - outline" id="input">
+    </div>
+    <div id="buttons_field">
+    </div>
 
 </html>
